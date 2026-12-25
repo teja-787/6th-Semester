@@ -81,7 +81,12 @@
         "title": "Code and lab work",
         "type": "Code",
         "path": "code/",
-        "files": []
+        "files": [
+          {
+      "title": "Basic Java Program",
+      "path": "basic_java_prog.java"
+    }
+        ]
       },
       {
         "title": "Reference resources",
