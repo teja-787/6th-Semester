@@ -1,0 +1,416 @@
+[
+  {
+    "code": "23MAT313",
+    "name": "Mathematics for Intelligent Systems",
+    "category": "Mathematics",
+    "icon": "calculator",
+    "description": "Linear algebra, probability, optimisation and mathematical foundations for intelligent systems.",
+    "folder": "courses/",
+    "materials": [
+      {
+        "title": "Lecture notes",
+        "type": "Notes",
+        "path": "notes/",
+        "files": []
+      },
+      {
+        "title": "Lecture slides",
+        "type": "Slides",
+        "path": "lecture-slides/",
+        "files": []
+      },
+      {
+        "title": "Assignments",
+        "type": "Assignments",
+        "path": "assignments/",
+        "files": []
+      },
+      {
+        "title": "Question papers",
+        "type": "Question papers",
+        "path": "question-papers/",
+        "files": []
+      },
+      {
+        "title": "Code and lab work",
+        "type": "Code",
+        "path": "code/",
+        "files": []
+      },
+      {
+        "title": "Reference resources",
+        "type": "Resources",
+        "path": "references/",
+        "files": []
+      }
+    ]
+  },
+  {
+    "code": "23AID111",
+    "name": "Object Oriented Programming",
+    "category": "Programming",
+    "icon": "code",
+    "description": "Programming concepts, object-oriented design, lab exercises and code examples.",
+    "folder": "courses/",
+    "materials": [
+      {
+        "title": "Lecture notes",
+        "type": "Notes",
+        "path": "notes/",
+        "files": []
+      },
+      {
+        "title": "Lecture slides",
+        "type": "Slides",
+        "path": "lecture-slides/",
+        "files": []
+      },
+      {
+        "title": "Assignments",
+        "type": "Assignments",
+        "path": "assignments/",
+        "files": []
+      },
+      {
+        "title": "Question papers",
+        "type": "Question papers",
+        "path": "question-papers/",
+        "files": []
+      },
+      {
+        "title": "Code and lab work",
+        "type": "Code",
+        "path": "code/",
+        "files": []
+      },
+      {
+        "title": "Reference resources",
+        "type": "Resources",
+        "path": "references/",
+        "files": []
+      }
+    ]
+  },
+  {
+    "code": "23PHY114",
+    "name": "Computational Mechanics 2",
+    "category": "Science",
+    "icon": "atom",
+    "description": "Computational methods and modelling concepts for mechanics.",
+    "folder": "courses/",
+    "materials": [
+      {
+        "title": "Lecture notes",
+        "type": "Notes",
+        "path": "notes/",
+        "files": []
+      },
+      {
+        "title": "Lecture slides",
+        "type": "Slides",
+        "path": "lecture-slides/",
+        "files": []
+      },
+      {
+        "title": "Assignments",
+        "type": "Assignments",
+        "path": "assignments/",
+        "files": []
+      },
+      {
+        "title": "Question papers",
+        "type": "Question papers",
+        "path": "question-papers/",
+        "files": []
+      },
+      {
+        "title": "Code and lab work",
+        "type": "Code",
+        "path": "code/",
+        "files": []
+      },
+      {
+        "title": "Reference resources",
+        "type": "Resources",
+        "path": "references/",
+        "files": []
+      }
+    ]
+  },
+  {
+    "code": "23AID201",
+    "name": "Modelling, Simulation & Analysis",
+    "category": "Engineering",
+    "icon": "chart",
+    "description": "Modelling workflows, simulation exercises, analysis and reports.",
+    "folder": "courses/",
+    "materials": [
+      {
+        "title": "Lecture notes",
+        "type": "Notes",
+        "path": "notes/",
+        "files": []
+      },
+      {
+        "title": "Lecture slides",
+        "type": "Slides",
+        "path": "lecture-slides/",
+        "files": []
+      },
+      {
+        "title": "Assignments",
+        "type": "Assignments",
+        "path": "assignments/",
+        "files": []
+      },
+      {
+        "title": "Question papers",
+        "type": "Question papers",
+        "path": "question-papers/",
+        "files": []
+      },
+      {
+        "title": "Code and lab work",
+        "type": "Code",
+        "path": "code/",
+        "files": []
+      },
+      {
+        "title": "Reference resources",
+        "type": "Resources",
+        "path": "references/",
+        "files": []
+      }
+    ]
+  },
+  {
+    "code": "23CHY115",
+    "name": "Introduction to Materials Informatics",
+    "category": "Science",
+    "icon": "flask",
+    "description": "Data-driven approaches and computational tools for materials science.",
+    "folder": "courses/",
+    "materials": [
+      {
+        "title": "Lecture notes",
+        "type": "Notes",
+        "path": "notes/",
+        "files": []
+      },
+      {
+        "title": "Lecture slides",
+        "type": "Slides",
+        "path": "lecture-slides/",
+        "files": []
+      },
+      {
+        "title": "Assignments",
+        "type": "Assignments",
+        "path": "assignments/",
+        "files": []
+      },
+      {
+        "title": "Question papers",
+        "type": "Question papers",
+        "path": "question-papers/",
+        "files": []
+      },
+      {
+        "title": "Code and lab work",
+        "type": "Code",
+        "path": "code/",
+        "files": []
+      },
+      {
+        "title": "Reference resources",
+        "type": "Resources",
+        "path": "references/",
+        "files": []
+      }
+    ]
+  },
+  {
+    "code": "23AID213",
+    "name": "Operating Systems",
+    "category": "Computer Science",
+    "icon": "monitor",
+    "description": "Operating-system concepts, process management, memory and systems labs.",
+    "folder": "courses/",
+    "materials": [
+      {
+        "title": "Lecture notes",
+        "type": "Notes",
+        "path": "notes/",
+        "files": []
+      },
+      {
+        "title": "Lecture slides",
+        "type": "Slides",
+        "path": "lecture-slides/",
+        "files": []
+      },
+      {
+        "title": "Assignments",
+        "type": "Assignments",
+        "path": "assignments/",
+        "files": []
+      },
+      {
+        "title": "Question papers",
+        "type": "Question papers",
+        "path": "question-papers/",
+        "files": []
+      },
+      {
+        "title": "Code and lab work",
+        "type": "Code",
+        "path": "code/",
+        "files": []
+      },
+      {
+        "title": "Reference resources",
+        "type": "Resources",
+        "path": "references/",
+        "files": []
+      }
+    ]
+  },
+  {
+    "code": "23AID215",
+    "name": "User Interface Design",
+    "category": "Design",
+    "icon": "palette",
+    "description": "Interface principles, user research, prototyping and design deliverables.",
+    "folder": "courses/",
+    "materials": [
+      {
+        "title": "Lecture notes",
+        "type": "Notes",
+        "path": "notes/",
+        "files": []
+      },
+      {
+        "title": "Lecture slides",
+        "type": "Slides",
+        "path": "lecture-slides/",
+        "files": []
+      },
+      {
+        "title": "Assignments",
+        "type": "Assignments",
+        "path": "assignments/",
+        "files": []
+      },
+      {
+        "title": "Question papers",
+        "type": "Question papers",
+        "path": "question-papers/",
+        "files": []
+      },
+      {
+        "title": "Code and lab work",
+        "type": "Code",
+        "path": "code/",
+        "files": []
+      },
+      {
+        "title": "Reference resources",
+        "type": "Resources",
+        "path": "references/",
+        "files": []
+      }
+    ]
+  },
+  {
+    "code": "23AID204",
+    "name": "Advanced Data Structures & Algorithm Analysis",
+    "category": "Computer Science",
+    "icon": "network",
+    "description": "Advanced data structures, algorithm design, complexity and analysis.",
+    "folder": "courses/",
+    "materials": [
+      {
+        "title": "Lecture notes",
+        "type": "Notes",
+        "path": "notes/",
+        "files": []
+      },
+      {
+        "title": "Lecture slides",
+        "type": "Slides",
+        "path": "lecture-slides/",
+        "files": []
+      },
+      {
+        "title": "Assignments",
+        "type": "Assignments",
+        "path": "assignments/",
+        "files": []
+      },
+      {
+        "title": "Question papers",
+        "type": "Question papers",
+        "path": "question-papers/",
+        "files": []
+      },
+      {
+        "title": "Code and lab work",
+        "type": "Code",
+        "path": "code/",
+        "files": []
+      },
+      {
+        "title": "Reference resources",
+        "type": "Resources",
+        "path": "references/",
+        "files": []
+      }
+    ]
+  },
+  {
+    "code": "23AID212",
+    "name": "Introduction to IoT",
+    "category": "Engineering",
+    "icon": "cpu",
+    "description": "Internet of Things fundamentals, devices, connectivity and practical projects.",
+    "folder": "courses/",
+    "materials": [
+      {
+        "title": "Lecture notes",
+        "type": "Notes",
+        "path": "notes/",
+        "files": []
+      },
+      {
+        "title": "Lecture slides",
+        "type": "Slides",
+        "path": "lecture-slides/",
+        "files": []
+      },
+      {
+        "title": "Assignments",
+        "type": "Assignments",
+        "path": "assignments/",
+        "files": []
+      },
+      {
+        "title": "Question papers",
+        "type": "Question papers",
+        "path": "question-papers/",
+        "files": []
+      },
+      {
+        "title": "Code and lab work",
+        "type": "Code",
+        "path": "code/",
+        "files": []
+      },
+      {
+        "title": "Reference resources",
+        "type": "Resources",
+        "path": "references/",
+        "files": []
+      }
+    ]
+  }
+]

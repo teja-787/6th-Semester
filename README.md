@@ -1,8 +1,57 @@
-## All 6th semester projects in this repo
-Our project, “Design and Implementation of an IoT-Based Intelligent Traffic Management System,” aims to develop a smart traffic signal system that reduces traffic congestion, minimizes waiting time, and provides priority for emergency vehicles.
+# Semester Academic Hub
 
-The system uses ultrasonic sensors to detect traffic density on different lanes and automatically adjusts the green signal duration according to the traffic level. An RFID-based mechanism is used to identify authorized emergency vehicles and provide them with priority through a safe signal sequence.
+A lightweight, responsive academic resource portal built with plain HTML, CSS and JavaScript. It is designed for a three-person team and deployed as a public static website with GitHub Pages.
 
-In addition to traffic management, the system incorporates environmental monitoring using an LDR sensor to automate streetlights and an MQ-2 gas sensor to detect gas or smoke and generate alerts.
+## Repository layout
 
-An Arduino Uno handles local signal control, while an ESP32 communicates with a Raspberry Pi 4, which manages local MQTT communication, data storage, and a web dashboard. ThingSpeak is used for cloud-based monitoring and analytics.
+```text
+semester-academic-hub/
+├── .github/workflows/deploy.yml
+├── website/                 # Public website root
+│   ├── index.html
+│   ├── courses.json         # Course catalogue and material links
+│   └── assets/
+├── courses/                 # Source materials, grouped by course
+└── docs/                    # Team workflow and conventions
+```
+
+## Run locally
+
+Because the site loads `courses.json` with `fetch`, run a local HTTP server from the `website` folder:
+
+```bash
+cd website
+python -m http.server 8000
+```
+
+Then visit http://localhost:8000.
+
+## Publish with GitHub Pages
+
+1. Create a GitHub repository named `semester-academic-hub`.
+2. Upload/push the contents of this project to the repository's `main` branch.
+3. In GitHub, open **Settings → Pages** and set the source to **GitHub Actions**.
+4. The included workflow deploys the `website/` directory on each push to `main`.
+5. Your public site will be available at `https://YOUR-USERNAME.github.io/semester-academic-hub/`.
+
+For a user/organisation site repository named `YOUR-USERNAME.github.io`, the URL is `https://YOUR-USERNAME.github.io/`.
+
+## Add materials
+
+Place each file in the correct course folder. For example:
+
+`courses/23MAT313-Mathematics-for-Intelligent-Systems/notes/unit-01-vectors.pdf`
+
+Then update the corresponding course entry in `website/courses.json` if you want to add a direct file link or a new material category.
+
+### Important static-site limitation
+
+GitHub Pages serves static files. Visitors can inspect the website's HTML, CSS and JavaScript using browser developer tools. Any file committed under `courses/` and deployed or linked publicly can be accessed by visitors. Do not commit confidential, personal, restricted, or assessment materials that you are not authorised to share. A private GitHub repository does not make files served by a public GitHub Pages site private.
+
+## Team workflow
+
+- `main`: reviewed, deployable version.
+- `dev`: integration branch for work in progress.
+- `feature/<short-description>`: individual changes.
+- Use pull requests into `dev`; merge `dev` into `main` after review.
+- Give each teammate **Write** access only if they need to contribute. Keep repository administration with one owner.
