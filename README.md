@@ -15,6 +15,27 @@ The public hub is under `website/` and includes the Team 15 profile section, Sup
 
 Never place a Supabase service-role key in browser code or the `website/` directory.
 
+### Supabase dashboard settings
+
+Configure Supabase Authentication → URL Configuration:
+
+- **Site URL:** `https://teja-787.github.io/6th-Semester/`
+- **Production redirect URL:** `https://teja-787.github.io/6th-Semester/auth.html`
+- **Production password recovery URL:** `https://teja-787.github.io/6th-Semester/auth.html#reset`
+- **Local redirect URL:** `http://localhost:8000/auth.html`
+- **Local password recovery URL:** `http://localhost:8000/auth.html#reset`
+
+Enable Email provider and Confirm email. Open registration does not require an invitation or administrator approval.
+
+GitHub Actions requires repository secrets:
+
+- `VITE_SUPABASE_URL`: `https://myftakadzaidjvcadphd.supabase.co`
+- `VITE_SUPABASE_ANON_KEY`: the Supabase publishable key
+
+The deploy workflow writes these values to `website/assets/js/config.js` at deployment time. Do not add them to tracked source manually or add a service-role key.
+
+For local testing, serve `website/` from a local HTTP server and temporarily set `window.TEAM15_SUPABASE_ANON_KEY` in `website/assets/js/config.js`, or generate it using the same runtime values; do not commit the resulting local key.
+
 ### Team photos and projects
 
 - Replace the illustrated initials in the profile cards by adding `website/assets/images/team/teja.jpg` and `website/assets/images/team/aparna.jpg`.

@@ -1,4 +1,4 @@
-// Replace these placeholders with public Supabase project settings.
-// The anon key is safe for browser use; do not add a service-role key.
-window.TEAM15_SUPABASE_URL = "";
+// Project URL is non-secret. The publishable key is injected at deployment
+// by GitHub Actions. Never add a service-role or secret key here.
+window.TEAM15_SUPABASE_URL = "https://myftakadzaidjvcadphd.supabase.co";
 window.TEAM15_SUPABASE_ANON_KEY = "";

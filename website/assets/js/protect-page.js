@@ -3,19 +3,18 @@
   const signinUrl = location.pathname.includes("/projects/") ? "../auth.html#signin" : "auth.html#signin";
 
   async function checkSession() {
-    const url = window.TEAM15_SUPABASE_URL || "";
-    const key = window.TEAM15_SUPABASE_ANON_KEY || "";
-
-    if (!url || !key) {
-      location.replace(signinUrl);
-      return false;
-    }
-    if (!window.supabase) {
+    if (!window.Team15Supabase) {
       location.replace(signinUrl);
       return false;
     }
 
-    const client = window.supabase.createClient(url, key);
+    let client;
+    try {
+      client = window.Team15Supabase.getClient();
+    } catch (error) {
+      location.replace(signinUrl);
+      return false;
+    }
     const { data, error } = await client.auth.getSession();
     if (error || !data.session) {
       location.replace(signinUrl);
@@ -25,7 +24,7 @@
     const user = data.session.user;
     if (!user.email_confirmed_at) {
       await client.auth.signOut();
-      location.replace("auth.html#signin");
+      location.replace(signinUrl);
       return false;
     }
 

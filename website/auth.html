@@ -34,11 +34,19 @@
         <div class="field"><label for="confirmPassword">Confirm password</label><input id="confirmPassword" type="password" autocomplete="new-password" required></div>
         <button class="auth-submit" type="submit">Create Account</button>
       </form>
+      <form class="auth-form" id="resetForm">
+        <h2>Set a new password</h2>
+        <p>Choose a secure replacement password.</p>
+        <div class="field"><label for="newPassword">New password</label><div class="password-row"><input id="newPassword" type="password" autocomplete="new-password" minlength="8" required><button type="button" data-toggle-password="newPassword" aria-label="Show password">Show</button></div></div>
+        <div class="field"><label for="confirmNewPassword">Confirm new password</label><div class="password-row"><input id="confirmNewPassword" type="password" autocomplete="new-password" minlength="8" required><button type="button" data-toggle-password="confirmNewPassword" aria-label="Show password">Show</button></div></div>
+        <button class="auth-submit" type="submit">Update Password</button>
+      </form>
       <p class="auth-message" id="authMessage" role="status" aria-live="polite"></p>
     </section>
   </main>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="assets/js/config.js"></script>
+  <script src="assets/js/supabase-client.js"></script>
   <script src="assets/js/auth.js"></script>
 </body>
 </html>
