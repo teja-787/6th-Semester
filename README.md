@@ -2,7 +2,7 @@
 
 ## Team 15 website
 
-The public hub is under `website/` and includes the course catalogue, Team 15 profile section, Supabase account pages, protected dashboard/resource areas and four sample projects.
+The public hub is under `website/` and includes the Team 15 profile section, Supabase account pages, protected dashboard/resource areas, nine course fundamentals and nine working course demonstrations.
 
 ### Supabase configuration
 

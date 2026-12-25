@@ -37,8 +37,12 @@ signinForm.onsubmit=async event=>{
   event.preventDefault();
   try{
     const client=getClient();
-    const {error}=await client.auth.signInWithPassword({email:$("signinEmail").value.trim(),password:$("signinPassword").value});
+    const {data,error}=await client.auth.signInWithPassword({email:$("signinEmail").value.trim(),password:$("signinPassword").value});
     if(error) throw error;
+    if(!data.user?.email_confirmed_at){
+      await client.auth.signOut();
+      throw new Error("Please verify your email address before signing in.");
+    }
     setMessage("Signed in successfully. Opening the hub…","success");
     location.href="dashboard.html";
   }catch(error){setMessage(error.message,"error");}

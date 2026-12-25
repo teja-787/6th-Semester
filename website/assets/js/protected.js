@@ -6,6 +6,9 @@ async function protect(){
   const client=window.supabase.createClient(url,key);
   const {data:{session}}=await client.auth.getSession();
   if(!session){location.replace("auth.html#signin");return;}
-  document.getElementById("signout").onclick=async()=>{await client.auth.signOut();location.replace("auth.html#signin");};
+  if(!session.user.email_confirmed_at){await client.auth.signOut();location.replace("auth.html#signin");return;}
+  const accountEmail=document.getElementById("accountEmail");
+  if(accountEmail) accountEmail.textContent=session.user.email||"";
+  document.getElementById("signout").onclick=async()=>{await client.auth.signOut();location.replace("index.html");};
 }
 protect();
