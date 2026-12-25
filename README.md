@@ -1,5 +1,28 @@
 # Semester Academic Hub
 
+## Team 15 website
+
+The public hub is under `website/` and includes the course catalogue, Team 15 profile section, Supabase account pages, protected dashboard/resource areas and four sample projects.
+
+### Supabase configuration
+
+1. Create a Supabase project.
+2. Enable email/password authentication.
+3. Enable email confirmation.
+4. Keep open registration enabled.
+5. Add the public project URL and anon key to `website/assets/js/config.js`.
+6. Configure the site URL and email redirect URLs in Supabase Authentication settings.
+
+Never place a Supabase service-role key in browser code or the `website/` directory.
+
+### Team photos and projects
+
+- Replace the illustrated initials in the profile cards by adding `website/assets/images/team/teja.jpg` and `website/assets/images/team/aparna.jpg`.
+- Keep the same 4:3 card proportions for consistent profile-card layouts.
+- Add or update sample project cards in `website/projects/index.html`.
+- Add course fundamentals through the reusable template in `website/course.html`; course content is maintained in `website/assets/js/course.js`.
+- The copyright year is calculated automatically in JavaScript and requires no manual updates.
+
 A lightweight, responsive academic resource portal built with plain HTML, CSS and JavaScript. It is designed for a three-person team and deployed as a public static website with GitHub Pages.
 
 ## Repository layout

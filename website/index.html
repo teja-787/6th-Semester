@@ -3,114 +3,126 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A shared academic resource hub for semester courses, notes, assignments, question papers and code.">
-  <meta name="theme-color" content="#f7f9fc">
-  <title>Semester Hub — Academic Workspace</title>
+  <meta name="description" content="Team 15 — 6th Semester Academic & Project Hub at Amrita Vishwa Vidyapeetham.">
+  <meta name="theme-color" content="#a4123f">
+  <title>TEAM 15 — 6th Semester Academic & Project Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-  <div class="app-shell">
-    <aside class="sidebar" id="sidebar">
-      <a class="brand" href="#" aria-label="Semester Hub home">
-        <span class="brand-mark">S</span>
-        <span><strong>Semester Hub</strong><small>ACADEMIC WORKSPACE</small></span>
-      </a>
-      <div class="side-label">WORKSPACE</div>
-      <nav class="side-nav" aria-label="Main navigation">
-        <a class="nav-link active" href="#courses"><span class="nav-icon">▦</span> All courses <span class="nav-count" id="navCourseCount">09</span></a>
-        <a class="nav-link" href="#materials"><span class="nav-icon">▤</span> Materials library</a>
-        <a class="nav-link" href="#guide"><span class="nav-icon">⌘</span> How to contribute</a>
-      </nav>
-      <div class="sidebar-bottom">
-        <div class="team-card">
-          <div class="team-icon">✦</div>
-          <strong>Built together</strong>
-          <p>A shared space for learning, organising and revising.</p>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Team 15 home">
+      <span class="brand-mark">T15</span>
+      <span><strong>TEAM 15</strong><small>ACADEMIC & PROJECT HUB</small></span>
+    </a>
+    <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#team">Our Team</a>
+      <a href="auth.html#signin">Sign In</a>
+      <a class="nav-cta" href="auth.html#signup">Create Account</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">AMRITA VISHWA VIDYAPEETHAM · 6TH SEMESTER</p>
+        <h1>Ideas into <em>Innovation.</em></h1>
+        <p class="hero-lead">A shared space to learn, build and showcase. Explore course resources, discover projects and follow the work of Team 15.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#courses">Enter the Hub <span>→</span></a>
+          <a class="button button-secondary" href="#platform">Discover the Platform</a>
         </div>
-        <div class="sidebar-foot">SEMESTER RESOURCE PORTAL<br><span>Made for collaborative learning</span></div>
       </div>
-    </aside>
+      <div class="hero-visual" aria-label="Connected ideas and collaboration illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="visual-card visual-main"><span>TEAM 15</span><strong>09</strong><small>COURSES</small></div>
+        <div class="visual-card visual-note"><b>04</b><small>SAMPLE PROJECTS</small></div>
+        <div class="visual-node node-a">OOP</div><div class="visual-node node-b">OS</div><div class="visual-node node-c">IoT</div><div class="visual-node node-d">UI</div>
+        <div class="visual-spark">✦</div>
+      </div>
+    </section>
 
-    <main class="main">
-      <header class="topbar">
-        <button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button>
-        <div class="breadcrumb">Workspace <span>/</span> <strong>Overview</strong></div>
-        <div class="topbar-right"><span class="status-dot"></span> Resource library</div>
-      </header>
+    <section class="intro" id="platform">
+      <p class="section-kicker">THE PLATFORM</p>
+      <h2>One Semester. One Shared Space.</h2>
+      <p>Team 15 brings academic resources and practical project work together, making it easier to learn consistently and build with purpose.</p>
+    </section>
 
-      <section class="hero">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR SEMESTER, ORGANISED</div>
-          <h1>Learn better.<br><span>Stay organised.</span></h1>
-          <p>One place for course notes, assignments, question papers, code and useful resources.</p>
-          <a class="hero-link" href="#courses">Explore your courses <span>↗</span></a>
-        </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-          <div class="art-card card-back"><span class="mini-line"></span><span class="mini-line short"></span><span class="mini-dot"></span></div>
-          <div class="art-card card-front"><div class="art-card-top"><span>STUDY PLAN</span><span class="art-check">✓</span></div><div class="art-big">09</div><div class="art-caption">courses in one workspace</div><div class="art-bars"><i></i><i></i><i></i><i></i><i></i></div></div>
-          <div class="floating-star">✳</div><div class="floating-plus">＋</div>
-        </div>
-      </section>
+    <section class="feature-grid" id="about" aria-label="Platform features">
+      <article class="feature-card">
+        <div class="feature-icon">⌘</div>
+        <p class="card-kicker">BUILD & SHOWCASE</p>
+        <h3>Projects</h3>
+        <p>Course-wise projects, clear documentation, source code and live demonstrations.</p>
+        <a href="projects/index.html">Explore projects <span>↗</span></a>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">▤</div>
+        <p class="card-kicker">LEARN & ORGANISE</p>
+        <h3>Learning Resources</h3>
+        <p>Nine courses with notes, slides, assignments, papers, code and reference materials.</p>
+        <a href="#courses">Browse courses <span>↗</span></a>
+      </article>
+    </section>
 
-      <section class="stats-grid" aria-label="Workspace summary">
-        <div class="stat-card"><div class="stat-icon purple">▦</div><div><strong id="courseStat">09</strong><span>Courses</span></div><small>THIS SEMESTER</small></div>
-        <div class="stat-card"><div class="stat-icon blue">▤</div><div><strong>06</strong><span>Material categories</span></div><small>PER COURSE</small></div>
-        <div class="stat-card"><div class="stat-icon green">⌁</div><div><strong>01</strong><span>Shared library</span></div><small>ONE SOURCE OF TRUTH</small></div>
-      </section>
+    <section class="courses-section" id="courses">
+      <div class="section-heading">
+        <div><p class="section-kicker">SEMESTER LIBRARY</p><h2>Explore courses</h2></div>
+        <span class="course-count"><strong id="courseStat">09</strong> COURSES</span>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search courses or topics"><kbd>⌘ K</kbd></label>
+        <select id="categoryFilter" aria-label="Filter by category"><option value="all">All categories</option></select>
+      </div>
+      <div class="course-grid" id="courseGrid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="emptyState"><strong>No courses found</strong><p>Try a different name or category.</p></div>
+    </section>
 
-      <section class="content-section" id="courses">
-        <div class="section-heading">
-          <div><div class="section-kicker">YOUR LEARNING SPACE</div><h2>Explore courses</h2><p>Choose a course to browse its organised materials.</p></div>
-          <div class="course-total"><span id="visibleCount">09</span> COURSES</div>
-        </div>
-        <div class="toolbar">
-          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search courses, codes or topics..." autocomplete="off"><kbd>⌘ K</kbd></label>
-          <div class="filter-wrap"><label for="categoryFilter" class="sr-only">Filter by category</label><select id="categoryFilter"><option value="all">All categories</option></select></div>
-        </div>
-        <div class="course-grid" id="courseGrid" aria-live="polite">
-          <div class="loading-state">Loading your courses…</div>
-        </div>
-        <div class="empty-state hidden" id="emptyState"><div>⌕</div><strong>No courses found</strong><p>Try a different course name, code or category.</p></div>
-      </section>
+    <section class="team-section" id="team">
+      <div class="team-heading"><p class="section-kicker">THE PEOPLE</p><h2>Meet the Team Behind the Hub.</h2></div>
+      <div class="profile-grid">
+        <article class="profile-card">
+          <div class="profile-photo"><span class="initials">TP</span></div>
+          <!-- Add actual photograph at: assets/images/team/teja.jpg -->
+          <div class="profile-body"><p>TEAM 15 · MEMBER 01</p><h3>P Teja Prakash Royal</h3><span>CB.AI.U4AIM24136</span></div>
+        </article>
+        <article class="profile-card">
+          <div class="profile-photo"><span class="initials">AS</span></div>
+          <!-- Add actual photograph at: assets/images/team/aparna.jpg -->
+          <div class="profile-body"><p>TEAM 15 · MEMBER 02</p><h3>Aparna S</h3><span>CB.AI.U4AIM24104</span></div>
+        </article>
+      </div>
+    </section>
 
-      <section class="library-section" id="materials">
-        <div class="library-copy"><div class="section-kicker">QUICK ACCESS</div><h2>Materials library</h2><p>Keep every resource in a predictable place. Open a course to find the matching folder.</p></div>
-        <div class="material-types">
-          <div><span class="type-icon lavender">▤</span><strong>Notes & slides</strong><small>Class notes and lecture decks</small></div>
-          <div><span class="type-icon peach">▧</span><strong>Assignments</strong><small>Tasks, briefs and submissions</small></div>
-          <div><span class="type-icon mint">{ }</span><strong>Code & labs</strong><small>Programs and practical work</small></div>
-          <div><span class="type-icon sky">◇</span><strong>Question papers</strong><small>Past papers and practice sets</small></div>
-        </div>
-      </section>
+    <section class="closing-cta">
+      <p class="section-kicker">JOIN THE HUB</p>
+      <h2>Ready to Make Something Meaningful?</h2>
+      <a class="button button-light" href="auth.html#signup">Create Your Account <span>→</span></a>
+    </section>
+  </main>
 
-      <section class="guide-section" id="guide">
-        <div><div class="section-kicker">KEEP IT CONSISTENT</div><h2>Contribute with confidence</h2><p>Use the same naming and folder rules so everyone can find what they need.</p></div>
-        <div class="guide-steps">
-          <div><span>01</span><p><strong>Choose the course</strong><small>Open the matching course folder in the repository.</small></p></div>
-          <div><span>02</span><p><strong>Use the right category</strong><small>Add the file to notes, slides, assignments, papers, code or references.</small></p></div>
-          <div><span>03</span><p><strong>Name files clearly</strong><small>Include unit, topic or lab number and a useful description.</small></p></div>
-        </div>
-      </section>
-
-      <footer class="footer"><a class="footer-brand" href="#"><span class="brand-mark small">S</span> Semester Hub</a><span>Organised learning starts here.</span><a href="#courses">Back to top ↑</a></footer>
-    </main>
-  </div>
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">T15</span><span><strong>TEAM 15</strong><small>6TH SEMESTER</small></span></a>
+      <p>Amrita Vishwa Vidyapeetham</p>
+      <a href="auth.html#signin">Sign In</a>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="currentYear"></span> Team 15 — 6th Semester Academic & Project Hub. All rights reserved. Created by P Teja Prakash Royal and Aparna S.</p>
+      <p>Course summaries are introductory learning material. Refer to official university materials for authoritative requirements.</p>
+    </div>
+  </footer>
 
   <div class="modal-backdrop hidden" id="courseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="course-modal">
       <button class="modal-close" id="modalClose" aria-label="Close course details">×</button>
-      <div class="modal-kicker" id="modalCode">COURSE</div>
-      <h2 id="modalTitle">Course title</h2>
-      <p id="modalDescription"></p>
-      <div class="modal-divider"></div>
-      <h3>Course materials</h3>
-      <div class="modal-materials" id="modalMaterials"></div>
-      <p class="modal-note">Add your files to the matching folder in the repository. The website links to those folders once materials are published.</p>
-      <a class="modal-folder-link" id="folderLink" href="#" target="_blank" rel="noopener">Open course folder <span>↗</span></a>
+      <p class="card-kicker" id="modalCode"></p><h2 id="modalTitle"></h2><p id="modalDescription"></p>
+      <a class="fundamental-link" id="fundamentalLink" href="#">Open introductory course notes →</a>
+      <div class="modal-divider"></div><h3>Course materials</h3><div class="modal-materials" id="modalMaterials"></div>
     </div>
   </div>
   <script src="assets/js/app.js"></script>
