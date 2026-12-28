@@ -37,7 +37,7 @@ The project gallery includes:
 - Operating Systems Simulator
 - Student Task Planner
 - Data Structures and Algorithm Visualisation Lab
-- Smart Room IoT Simulator
+- Adaptive IoT Traffic Management Simulator
 
 Project cards are generated from project metadata through `scripts/build_projects_index.py`.
 

@@ -39,7 +39,19 @@
   </footer>
   <script>
     const safe = value => String(value).replace(/[&<>"']/g, char => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[char]));
-    fetch("project-index.json").then(response => response.ok ? response.json() : []).then(projects => {
+    const fallbackProjects = [
+      ["neuro-symbolic","23MAT313","Neuro-Symbolic Reasoning Playground","A transparent rule-based reasoning demonstration.","Working demonstration","neuro-symbolic.html","../assets/images/projects/neuro-symbolic.svg","HTML","CSS","JavaScript"],
+      ["library","23AID111","Library Management System","Java library operations demonstrating OOP and collections.","Working demonstration","library.html","../assets/images/projects/library.svg","Java","OOP","Collections"],
+      ["beam-analysis","23PHY114","Beam Analysis using FEM","Educational beam stiffness and deflection analysis.","Working demonstration","beam-analysis.html","../assets/images/projects/beam-analysis.svg","HTML","CSS","JavaScript","FEM"],
+      ["mass-spring","23AID201","Mass-Spring-Damper Simulator","Numerical second-order system response simulation.","Working demonstration","mass-spring.html","../assets/images/projects/mass-spring.svg","HTML","CSS","JavaScript"],
+      ["materials-explorer","23CHY115","MD-HIT Materials Property Explorer","Educational composition redundancy and property prediction interface.","In progress","materials-explorer.html","../assets/images/projects/materials-explorer.svg","HTML","CSS","JavaScript"],
+      ["cpu-scheduler","23AID213","Operating Systems Simulator","CPU scheduling and paging replacement simulator.","Working demonstration","cpu-scheduler.html","../assets/images/projects/cpu-scheduler.svg","HTML","CSS","JavaScript"],
+      ["task-planner","23AID215","Student Task Planner","Accessible responsive task management dashboard.","Working demonstration","task-planner.html","../assets/images/projects/task-planner.svg","HTML","CSS","JavaScript"],
+      ["data-structures","23AID204","Data Structures Visualisation Lab","BST, AVL, heap, trie, hash table and knapsack demonstrations.","Working demonstration","data-structures.html","../assets/images/projects/data-structures.svg","HTML","CSS","JavaScript"],
+      ["traffic-management","23AID212","Adaptive IoT Traffic Management","Multi-junction adaptive signal timing with simulated sensors and emergency priority.","Working demonstration","traffic-management.html","../assets/images/projects/traffic-management.svg","HTML","CSS","JavaScript","IoT Simulation"]
+    ].map(([,courseCode,title,description,status,detailPage,coverImage,...technologies]) => ({courseCode,title,description,status,detailPage,coverImage,technologies}));
+
+    fetch("project-index.json").then(response => response.ok ? response.json() : fallbackProjects).then(projects => {
       document.getElementById("projectGrid").innerHTML = projects.map(project => `
         <article class="project-card">
           <img src="${safe(project.coverImage)}" alt="${safe(project.title)} illustration" loading="lazy">

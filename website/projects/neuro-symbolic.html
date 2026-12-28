@@ -10,6 +10,6 @@ document.getElementById("infer").onclick=()=>{
  if(project&&confidence>=60)steps.push(`Rule: completedProject AND confidence >= 60 → recommendation score ${confidence}%`);
  if(!steps.length)steps.push("No facts selected: no rule can be grounded.");
  document.getElementById("steps").innerHTML=steps.map(s=>`<div class="step">${s}</div>`).join("");
- document.getElementById("result").textContent=conclusions.length conclusions.join("; ")+".":"No conclusion reached.";
+ document.getElementById("result").textContent=conclusions.length ? conclusions.join("; ")+".":"No conclusion reached.";
 };
 </script></body></html>

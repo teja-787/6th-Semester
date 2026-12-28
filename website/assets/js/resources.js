@@ -7,7 +7,7 @@ Promise.all([fetch("courses.json"), fetch("resources-index.json").catch(() => nu
   .then(async ([courseResponse, indexResponse]) => {
     if (!courseResponse.ok) throw new Error("Course data could not be loaded.");
     const courses = await courseResponse.json();
-    const index = indexResponse && indexResponse.ok   await indexResponse.json() : {};
+    const index = indexResponse && indexResponse.ok ? await indexResponse.json() : {};
 
     root.innerHTML = courses.map(course => {
       const files = index[course.code] || [];
@@ -19,10 +19,10 @@ Promise.all([fetch("courses.json"), fetch("resources-index.json").catch(() => nu
         <h2>${safe(course.name)}</h2>
         <p>${safe(course.description)}</p>
         <div class="resource-links">
-          <a href="course.html code=${encodeURIComponent(course.code)}">Fundamentals & practice →</a>
+          <a href="course.html?code=${encodeURIComponent(course.code)}">Fundamentals & practice →</a>
           ${links}
         </div>
-        ${files.length   "" : '<p class="resource-empty">No uploaded course files yet. Introductory notes are available.</p>'}
+        ${files.length ? "" : '<p class="resource-empty">No uploaded course files yet. Introductory notes are available.</p>'}
       </article>`;
     }).join("");
   })

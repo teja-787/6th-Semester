@@ -5,7 +5,7 @@ document.getElementById("addProcess").onclick=()=>{const name=document.getElemen
 document.getElementById("run").onclick=()=>{
  if(!processes.length)return;const algorithm=document.getElementById("algorithm").value;let gantt=[],table=[];
  if(algorithm==="FCFS"||algorithm==="SJF"){
-  let ready=[...processes].sort((a,b)=>algorithm==="FCFS" a.arrival-b.arrival:(a.arrival-b.arrival)||a.burst-b.burst),time=0;
+  let ready=[...processes].sort((a,b)=>algorithm==="FCFS" ? a.arrival-b.arrival:(a.arrival-b.arrival)||a.burst-b.burst),time=0;
   ready.forEach(p=>{time=Math.max(time,p.arrival);gantt.push({name:p.name,start:time,end:time+p.burst});time+=p.burst;table.push({name:p.name,waiting:time-p.burst-p.arrival,turnaround:time-p.arrival});});
  }else{
   let remaining=processes.map(p=>({...p,remaining:p.burst})).sort((a,b)=>a.arrival-b.arrival),time=0,q=+document.getElementById("quantum").value||2,queue=[],done=[];
@@ -24,7 +24,7 @@ document.getElementById("runMemory").onclick=()=>{
  refs.forEach((page,index)=>{
   let fault=!frames.includes(page);
   if(fault){faults++;if(frames.length<framesCount){frames.push(page);queue.push(page)}else if(method==="FIFO"){const victim=queue.shift();frames[frames.indexOf(victim)]=page;queue.push(page)}else{const lastUsed=frames.map(p=>{const pos=refs.slice(0,index).lastIndexOf(p);return pos});const victim=frames[lastUsed.indexOf(Math.min(...lastUsed))];frames[frames.indexOf(victim)]=page}}
-  history.push(`${page}: ${frames.join(" ")}${fault " [FAULT]":" [hit]"}`);
+  history.push(`${page}: ${frames.join(" ")}${fault ? " [FAULT]":" [hit]"}`);
  });
  document.getElementById("memoryResult").innerHTML=`<b>${faults} page faults</b><br>`+history.join("<br>");
 };

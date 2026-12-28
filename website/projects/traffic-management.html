@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Adaptive IoT Traffic Management - Team 15</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <script src="../assets/js/site-shell.js" defer></script>
+  <style>
+    .traffic{max-width:1180px;margin:auto;padding:50px 20px}
+    .traffic-grid{display:grid;grid-template-columns:300px 1fr;gap:16px}
+    .panel{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px}
+    .junctions{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .junction{border:1px solid var(--line);border-radius:12px;padding:14px}
+    .junction strong{display:block;font:800 28px "Manrope";color:var(--course-accent,#D97706)}
+    .controls label{display:block;margin-top:12px;font-size:12px;font-weight:700}
+    .controls input,.controls select{width:100%;height:42px;border:1px solid var(--line);border-radius:8px;padding:0 10px;margin-top:6px}
+    .controls button{width:100%;height:44px;margin-top:14px;border:0;border-radius:8px;background:var(--maroon);color:white;cursor:pointer}
+    .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+    .metric{border:1px solid var(--line);border-radius:10px;padding:12px}
+    .emergency{border-left:4px solid #b91c1c}
+    @media(max-width:780px){.traffic-grid{grid-template-columns:1fr}.junctions{grid-template-columns:1fr}.metrics{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main class="traffic">
+    <p class="tag">WORKING DEMONSTRATION - SIMULATED IOT</p>
+    <h1>Adaptive IoT Traffic Management</h1>
+    <p>23AID212 - Introduction to IoT</p>
+    <div class="traffic-grid">
+      <section class="panel controls">
+        <h2>Simulation controls</h2>
+        <label for="vehicles">Vehicle demand</label>
+        <input id="vehicles" type="number" min="1" max="100" value="42">
+        <label for="pedestrians">Pedestrian waiting</label>
+        <input id="pedestrians" type="number" min="0" max="100" value="18">
+        <label for="emergency">Emergency vehicle</label>
+        <select id="emergency"><option value="none">No emergency</option><option value="north">North approach</option><option value="east">East approach</option><option value="south">South approach</option><option value="west">West approach</option></select>
+        <label for="runTime">Simulation duration (seconds)</label>
+        <input id="runTime" type="number" min="10" max="300" value="60">
+        <button id="runTraffic">Run traffic simulation</button>
+      </section>
+      <section class="panel">
+        <h2>Simulated junction network</h2>
+        <div class="junctions" id="junctions"></div>
+        <div class="metrics">
+          <div class="metric"><small>Average waiting time</small><strong id="waitMetric">-</strong></div>
+          <div class="metric"><small>Throughput</small><strong id="throughputMetric">-</strong></div>
+          <div class="metric"><small>Emergency delay</small><strong id="emergencyMetric">-</strong></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script>
+    const junctionNames=["North Junction","East Junction","South Junction","West Junction"];
+    function renderInitial(){document.getElementById("junctions").innerHTML=junctionNames.map(name=>`<article class="junction"><h3>${name}</h3><span>Waiting vehicles: -</span><br><span>Adaptive green time: -</span></article>`).join("")}
+    document.getElementById("runTraffic").onclick=()=>{
+      const demand=+document.getElementById("vehicles").value,pedestrians=+document.getElementById("pedestrians").value,duration=+document.getElementById("runTime").value,emergency=document.getElementById("emergency").value;
+      if(demand<1||demand>100||pedestrians<0||pedestrians>100||duration<10||duration>300){alert("Enter vehicle demand 1-100, pedestrians 0-100 and duration 10-300 seconds.");return}
+      const results=junctionNames.map((name,index)=>{
+        const direction=name.split(" ")[0].toLowerCase();
+        const sensorLoad=Math.max(0,Math.round(demand*(0.7+(index*0.11))+((direction===emergency)?25:0)-((index%2)*6)));
+        const greenTime=Math.max(12,Math.min(60,20+sensorLoad/4+(pedestrians>30&&index===1?8:0)));
+        const emergencyPriority=direction===emergency;
+        return{name,direction,sensorLoad,greenTime,emergencyPriority};
+      });
+      document.getElementById("junctions").innerHTML=results.map(r=>`<article class="junction ${r.emergencyPriority?"emergency":""}"><h3>${r.name}</h3><span>Simulated demand: ${r.sensorLoad} vehicles</span><br><strong>${r.greenTime.toFixed(0)} s</strong><span>${r.emergencyPriority?"Emergency priority active":"Adaptive green time"}</span></article>`).join("");
+      const waiting=results.reduce((sum,r)=>sum+r.sensorLoad/r.greenTime,0);
+      const throughput=Math.round(results.reduce((sum,r)=>sum+r.sensorLoad*Math.min(r.greenTime/20,2),0)*(duration/60));
+      const emergencyDelay=emergency==="none"?0:Math.max(0,3-(duration/300)*3);
+      document.getElementById("waitMetric").textContent=waiting.toFixed(1)+" vehicles/s";
+      document.getElementById("throughputMetric").textContent=throughput+" vehicles";
+      document.getElementById("emergencyMetric").textContent=emergencyDelay.toFixed(1)+" s";
+    };
+    renderInitial();
+  </script>
+</body>
+</html>
