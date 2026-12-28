@@ -79,7 +79,7 @@
     if (page === "course.html") {
       breadcrumb.innerHTML = `<a href="${root}index.html">Home</a><span> / </span><a href="${root}courses.html">Courses</a><span> / </span><strong>Course fundamentals</strong>`;
     } else {
-      const label = page === "index.html" ? "Project gallery" : document.title.split(" - ")[0];
+      const label = page === "index.html" ? "Project gallery" : document.title.split(/ - | — /)[0];
       breadcrumb.innerHTML = `<a href="${root}index.html">Home</a><span> / </span><a href="${root}projects/index.html">Projects</a><span> / </span><strong>${label}</strong>`;
     }
     main.insertBefore(breadcrumb, main.firstChild);

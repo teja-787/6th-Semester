@@ -41,13 +41,17 @@ The project gallery includes:
 
 Project cards are generated from project metadata through `scripts/build_projects_index.py`.
 
-## Automatic discovery
+## Automatic resource discovery
 
 `scripts/build_resources_index.py` scans nested course folders and generates `website/resources-index.json` during GitHub Actions deployment.
 
 Supported resource types include PDF, PPT/PPTX, DOC/DOCX, XLS/XLSX, TXT, CSV, images, Java, Python, C/C++, MATLAB, JavaScript, HTML, CSS and JSON. README and generated index files are excluded.
 
-`scripts/build_projects_index.py` discovers nearby `project.json` metadata files and generates `website/projects/project-index.json`.
+Do not edit the generated resource index by hand.
+
+## Automatic project discovery
+
+`scripts/build_projects_index.py` discovers nearby `project.json` metadata files and generates `website/projects/project-index.json` before upload. The generated catalogue is not an authentication or source-control boundary.
 
 ## Repository structure
 
@@ -77,6 +81,8 @@ ASSET_CREDITS.md
 ```
 
 ## Run locally
+
+The website loads JSON with `fetch`, so use a local HTTP server:
 
 ```bash
 cd website
@@ -122,21 +128,24 @@ No official Amrita logo or Amma photograph is stored unless an authorised asset 
 
 ## Materials Informatics status
 
-The Materials Property Explorer uses an educational sample dataset and a transparent greedy-selection scaffold based on the MD-HIT paper:
+The Materials Property Explorer uses an educational sample dataset and a transparent greedy-selection scaffold informed by the MD-HIT paper (DOI: https://doi.org/10.1038/s41524-024-01426-z).
 
-- DOI: https://doi.org/10.1038/s41524-024-01426-z
-
-It does not claim original paper results or fabricate Materials Project data, pretrained MatScholar embeddings, XRD/OFM datasets or measured experiments.
+It does not claim original paper results or fabricate Materials Project data, pretrained MatScholar embeddings, XRD/OFM datasets or measured experiments. Unavailable data and model components are labelled rather than presented as results.
 
 ## GitHub Pages deployment
 
 GitHub Actions scans resources and projects and deploys the `website/` directory on pushes to `main`.
 
-Do not merge or push to `main` without explicit approval.
+1. Push changes to `main`.
+2. Open the repository Actions tab.
+3. Confirm the Deploy Semester Hub workflow completed.
+4. Open https://teja-787.github.io/6th-Semester/.
+
+Do not require Supabase, backend services or environment secrets for the static website.
 
 ## Static-site limitations
 
-All deployed HTML, CSS, JavaScript and public course files can be inspected and downloaded. GitHub Pages does not provide private file storage or authentication.
+All deployed HTML, CSS, JavaScript and public course files can be inspected and downloaded. GitHub Pages does not provide private file storage or authentication. Use private storage or a backend with authorisation controls for confidential materials.
 
 ## Contributing
 
