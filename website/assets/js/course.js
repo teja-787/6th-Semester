@@ -53,8 +53,18 @@ fetch("courses.json").then(r=>r.json()).then(courses=>{
  document.getElementById("conceptGrid").innerHTML=(fundamentals[course.code]||["Consult the official course syllabus for the current course scope.","Use textbooks and faculty materials for authoritative definitions."]).map((text,i)=>`<article class="concept-card"><h3>${i+1}. Key concept</h3><p>${text}</p></article>`).join("");
  document.getElementById("examples").innerHTML=examples[course.code]||"<p>Review worked examples from official course materials.</p>";
  document.getElementById("practice").innerHTML=(practice[course.code]||["Summarise one core topic in your own words.","Create a small worked example."]).map(q=>`<div>${q}</div>`).join("");
- document.getElementById("resources").innerHTML=`<li><a href="${sources[course.code]||"https://www.amrita.edu/"}" target="_blank">Official Amrita source</a></li><li>Course lecture notes and slides</li><li>Faculty-prescribed textbooks and lab briefs</li><li><a href="resources.html">Team 15 learning resource area</a></li>`;
- const projectLinks={ "23AID111":"projects/library.html","23AID213":"projects/cpu-scheduler.html","23AID215":"projects/task-planner.html","23AID212":"projects/smart-room.html"};
- document.getElementById("related").innerHTML=projectLinks[course.code]?`<a class="fundamental-link" href="${projectLinks[course.code]}">Open related sample project →</a>`:"<p>Browse the <a href=\"projects/index.html\">Team 15 project gallery</a> for demonstrations.</p>";
+ document.getElementById("resources").innerHTML=`<li><a href="${sources[course.code]||"https://www.amrita.edu/"}" target="_blank" rel="noopener">Official Amrita source</a></li><li><a href="resources.html#${course.code}">Browse available course files</a></li><li>Faculty-prescribed textbooks and lab briefs</li>`;
+ const projectLinks={
+  "23MAT313":"projects/neuro-symbolic.html",
+  "23AID111":"projects/library.html",
+  "23PHY114":"projects/beam-analysis.html",
+  "23AID201":"projects/mass-spring.html",
+  "23CHY115":"projects/materials-explorer.html",
+  "23AID213":"projects/cpu-scheduler.html",
+  "23AID215":"projects/task-planner.html",
+  "23AID204":"projects/data-structures.html",
+  "23AID212":"projects/smart-room.html"
+ };
+ document.getElementById("related").innerHTML=projectLinks[course.code]?`<a class="fundamental-link" href="${projectLinks[course.code]}">Open course demonstration →</a>`:"<a class=\"fundamental-link\" href=\"projects/index.html\">Open project gallery →</a>";
  document.querySelector(".year").textContent=new Date().getFullYear();
 });

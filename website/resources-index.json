@@ -1,0 +1,22 @@
+{
+  "23AID111": [
+    {
+      "title": "Basic Java Prog",
+      "category": "Code",
+      "path": "courses/23AID111-Object-Oriented-Programming/code/basic_java_prog.java"
+    },
+    {
+      "title": "Librarymanagementsystem",
+      "category": "Code",
+      "path": "courses/23AID111-Object-Oriented-Programming/code/LibraryManagementSystem.java"
+    }
+  ],
+  "23AID201": [],
+  "23AID204": [],
+  "23AID212": [],
+  "23AID213": [],
+  "23AID215": [],
+  "23CHY115": [],
+  "23MAT313": [],
+  "23PHY114": []
+}

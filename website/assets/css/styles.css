@@ -19,3 +19,35 @@
 @media(max-width:900px){.hero{grid-template-columns:1fr}.hero-visual{display:none}.hero h1{font-size:62px}.course-grid{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:1fr}.profile-grid{gap:12px}}
 @media(max-width:680px){.site-header{height:70px;padding:0 20px}.menu-button{display:block}.main-nav{display:none;position:absolute;left:12px;right:12px;top:64px;background:white;border:1px solid var(--line);border-radius:12px;padding:14px;flex-direction:column;align-items:stretch;gap:4px}.main-nav.open{display:flex}.main-nav a{padding:11px}.nav-cta{text-align:center}.hero{min-height:auto;padding:55px 20px 60px}.hero h1{font-size:46px;letter-spacing:-2.5px}.hero-lead{font-size:16px}.hero-actions{flex-direction:column}.button{width:100%}.feature-grid{padding:0 16px;margin-bottom:70px}.feature-card{min-height:auto}.courses-section{padding:55px 16px}.section-heading{align-items:start}.section-heading h2{font-size:31px}.toolbar{flex-direction:column}.toolbar select{width:100%}.course-grid{grid-template-columns:1fr}.team-section{padding:70px 16px}.profile-grid{grid-template-columns:1fr}.profile-photo{height:230px}.footer-main{padding:25px 20px;align-items:flex-start}.footer-main p{display:none}.footer-bottom{display:block;padding:20px}.footer-bottom p:last-child{text-align:left;margin-top:12px}.closing-cta h2{font-size:34px}.modal-materials{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Shared horizontal navigation and theme palette */
+.site-header{background:var(--charcoal);color:#fff;border-bottom:0;backdrop-filter:none}
+.site-header .brand small{color:#d1c7cb}
+.site-header .main-nav{gap:8px}
+.site-header .main-nav a{color:#fff;padding:12px 14px;border-radius:8px;transition:background .18s,color .18s}
+.site-header .main-nav a:hover{color:#fff!important;background:#3a3034}
+.site-header .main-nav a.active{background:#3a3034;color:#fff!important;box-shadow:inset 0 -3px var(--maroon)}
+.site-header .menu-button{color:white}
+.site-header .theme-toggle{width:40px;height:40px;border:1px solid #55484d;border-radius:9px;background:transparent;color:white;font-size:18px;cursor:pointer;transition:background .18s}
+.site-header .theme-toggle:hover{background:#3a3034}
+.page-container{max-width:1180px;margin:0 auto;padding:52px 20px 76px}
+.breadcrumbs{font-size:12px;color:var(--muted);margin-bottom:26px}
+.breadcrumbs a{color:var(--maroon);text-decoration:none}
+.catalogue h1,.page-container h1{font:800 clamp(34px,5vw,48px)/1.1 "Manrope";letter-spacing:-2px;margin:10px 0}
+.page-intro{max-width:720px;color:var(--muted);line-height:1.75}
+.course-card-link{display:block;color:inherit;text-decoration:none}
+.course-card-link h2{font:700 17px/1.35 "Manrope";margin:8px 0}
+.card-link{display:inline-flex;gap:12px;margin-top:16px;color:var(--maroon);font-size:12px;font-weight:700}
+.hidden{display:none!important}
+html[data-theme="dark"]{--ivory:#191719;--charcoal:#f5eff1;--muted:#c0b5b9;--line:#40373b;--rose:#35272c;--white:#211d20}
+html[data-theme="dark"] body{background:#191719;color:#f5eff1}
+html[data-theme="dark"] .site-header{background:#121112}
+html[data-theme="dark"] .feature-card,html[data-theme="dark"] .course-card,html[data-theme="dark"] .profile-card,html[data-theme="dark"] .panel,html[data-theme="dark"] .project-card,html[data-theme="dark"] .dash-card,html[data-theme="dark"] .sensor,html[data-theme="dark"] .device,html[data-theme="dark"] .history,html[data-theme="dark"] .long-section,html[data-theme="dark"] .concept-card,html[data-theme="dark"] .course-modal{background:#242023;color:#f5eff1;border-color:var(--line)}
+html[data-theme="dark"] .courses-section{background:#201c1f}
+html[data-theme="dark"] .visual-card{background:#242023}
+html[data-theme="dark"] .button-secondary,html[data-theme="dark"] .search-box,html[data-theme="dark"] .toolbar select{background:#242023;color:#f5eff1;border-color:var(--line)}
+html[data-theme="dark"] .search-box input{background:#242023;color:#f5eff1}
+html[data-theme="dark"] .profile-photo{background:#30262a}
+html[data-theme="dark"] .resource-course{background:#242023;border-color:var(--line)}
+html[data-theme="dark"] .closing-cta{background:#3c0c1d}
+@media(max-width:680px){.site-header .main-nav{background:#211d20;border-color:#55484d}.site-header .main-nav a{color:white}.site-header .main-nav a.active{background:#3a3034}}

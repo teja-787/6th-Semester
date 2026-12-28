@@ -1,1 +1,30 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Learning Resources — Team 15</title><link rel="stylesheet" href="assets/css/styles.css"><style>.dashboard{max-width:1180px;margin:0 auto;padding:55px 20px}</style></head><body><header class="site-header"><a class="brand" href="dashboard.html"><span class="brand-mark">T15</span><span><strong>TEAM 15</strong><small>ACADEMIC & PROJECT HUB</small></span></a></header><main class="dashboard"><p class="section-kicker">PROTECTED RESOURCE AREA</p><h1 style="font:800 42px 'Manrope';letter-spacing:-2px">Learning Resources</h1><div class="course-grid" id="courseGrid"></div></main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="assets/js/config.js"></script><script src="assets/js/supabase-client.js"></script><script src="assets/js/protect-page.js"></script><script src="assets/js/protected.js"></script><script src="assets/js/resources.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Learning Resources - Team 15</title>
+  <meta name="description" content="Browse Team 15 course fundamentals and available course-wise files.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site-shell.js" defer></script>
+  <style>
+    .resource-page{max-width:1180px;margin:auto;padding:52px 20px 76px}
+    .resource-course{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:14px}
+    .resource-course h2{font:700 19px "Manrope";margin:4px 0}
+    .resource-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .resource-links a{border:1px solid var(--line);border-radius:8px;padding:9px 12px;text-decoration:none;color:var(--maroon);font-size:12px}
+    .resource-empty{color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main class="resource-page">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span> / </span><strong>Resources</strong></nav>
+    <p class="section-kicker">COURSE-WISE LIBRARY</p>
+    <h1>Learning Resources</h1>
+    <p class="page-intro">Read introductory course notes, practice key concepts, and open files already available in the repository.</p>
+    <div id="courseGrid" aria-live="polite"></div>
+  </main>
+  <footer class="site-footer"><div class="footer-bottom"><p>© <span data-current-year></span> Team 15 - 6th Semester Academic & Project Hub.</p><p>Course notes are introductory. Refer to official university materials for authoritative requirements.</p></div></footer>
+  <script src="assets/js/resources.js" defer></script>
+</body>
+</html>

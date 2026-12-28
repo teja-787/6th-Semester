@@ -30,27 +30,8 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Inject Supabase runtime configuration
-        env:
-          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
-          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
-        run: |
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-          import os
-
-          url = os.environ.get("VITE_SUPABASE_URL", "").strip()
-          key = os.environ.get("VITE_SUPABASE_ANON_KEY", "").strip()
-          if not url or not key:
-              raise SystemExit("Missing VITE_SUPABASE_URL or VITE_SUPABASE_ANON_KEY Actions secret")
-
-          config = (
-              f"window.TEAM15_SUPABASE_URL = {json.dumps(url)};\n"
-              f"window.TEAM15_SUPABASE_ANON_KEY = {json.dumps(key)};\n"
-          )
-          Path("website/assets/js/config.js").write_text(config, encoding="utf-8")
-          PY
+      - name: Discover course resources
+        run: python3 scripts/build_resources_index.py
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
