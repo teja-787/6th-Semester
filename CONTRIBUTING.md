@@ -8,4 +8,12 @@
 6. Open a pull request into `dev`, describe the change and ask a teammate to review.
 7. After testing, the repository owner merges `dev` into `main`.
 
+Before a pull request, generate both discovery indexes:
+
+```bash
+python scripts/build_resources_index.py
+python scripts/build_projects_index.py
+python -m http.server 8000 --directory website
+```
+
 Do not upload passwords, API keys, private student information, copyrighted material without permission, or restricted assessment content.

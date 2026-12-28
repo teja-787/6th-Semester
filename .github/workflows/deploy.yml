@@ -33,6 +33,9 @@ jobs:
       - name: Discover course resources
         run: python3 scripts/build_resources_index.py
 
+      - name: Discover projects
+        run: python3 scripts/build_projects_index.py
+
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:

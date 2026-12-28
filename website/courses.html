@@ -1,27 +1,34 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Explore all nine Team 15 semester courses and their learning notes.">
-  <title>Courses â€” Team 15</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore all nine Team 15 semester courses and learning notes.">
+  <title>Courses - TEAM 15</title>
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="assets/images/branding/team15-favicon.svg" type="image/svg+xml">
   <script src="assets/js/site-shell.js" defer></script>
 </head>
 <body>
   <header class="site-header"></header>
   <main class="catalogue page-container">
     <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span> / </span><strong>Courses</strong></nav>
-    <p class="section-kicker">6TH SEMESTER Â· COURSE CATALOGUE</p>
+    <p class="section-kicker">6TH SEMESTER - COURSE CATALOGUE</p>
     <h1>Explore courses</h1>
-    <p class="page-intro">Choose a course to read introductory fundamentals, review examples and practice questions, and open the related demonstration.</p>
+    <p class="page-intro">Choose a course to review introductory fundamentals, examples, practice questions and a related demonstration.</p>
     <div class="toolbar">
-      <label class="search-box"><span aria-hidden="true">âŒ•</span><input id="courseSearch" type="search" placeholder="Search courses or topics" aria-label="Search courses"></label>
+      <label class="search-box"><span aria-hidden="true">Search</span><input id="courseSearch" type="search" placeholder="Search courses or topics" aria-label="Search courses"></label>
       <select id="categoryFilter" aria-label="Filter by course category"><option value="all">All categories</option></select>
     </div>
     <div class="course-grid" id="courseGrid" aria-live="polite"></div>
     <p class="empty-state hidden" id="emptyState">No courses match your search.</p>
   </main>
-  <footer class="site-footer"><div class="footer-bottom"><p>Â© <span data-current-year></span> Team 15 â€” 6th Semester Academic & Project Hub.</p><p>Course notes are introductory. Refer to official university materials for authoritative requirements.</p></div></footer>
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>© <span data-current-year></span> Team 15 - 6th Semester Academic & Project Hub.</p>
+      <p>Course notes are introductory. Refer to official university materials for authoritative requirements.</p>
+    </div>
+  </footer>
   <script src="assets/js/courses.js" defer></script>
 </body>
 </html>

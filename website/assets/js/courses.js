@@ -12,11 +12,12 @@ function renderCourses() {
     (category === "all" || course.category === category)
   );
   grid.innerHTML = visible.map(course => `
-    <a class="course-card course-card-link" href="course.html?code=${encodeURIComponent(course.code)}">
+    <a class="course-card course-card-link" data-course="${escapeHtml(course.code)}" href="course.html?code=${encodeURIComponent(course.code)}">
       <span class="course-code">${escapeHtml(course.code)}</span>
       <h2>${escapeHtml(course.name)}</h2>
       <p>${escapeHtml(course.description)}</p>
-      <span class="card-link">Course fundamentals <span aria-hidden="true">→</span></span>
+      <span class="course-card-stats"><span>${course.resourceCount || 0} resources</span><span>1 project</span></span>
+      <span class="card-link">View course <span aria-hidden="true">→</span></span>
     </a>`).join("");
   emptyState.classList.toggle("hidden", visible.length > 0);
 }

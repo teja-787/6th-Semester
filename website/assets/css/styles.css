@@ -51,3 +51,56 @@ html[data-theme="dark"] .profile-photo{background:#30262a}
 html[data-theme="dark"] .resource-course{background:#242023;border-color:var(--line)}
 html[data-theme="dark"] .closing-cta{background:#3c0c1d}
 @media(max-width:680px){.site-header .main-nav{background:#211d20;border-color:#55484d}.site-header .main-nav a{color:white}.site-header .main-nav a.active{background:#3a3034}}
+
+/* Course identity tokens */
+:root{
+  --course-math:#6366F1;--course-oop:#2563EB;--course-mechanics:#0F766E;
+  --course-modelling:#7C3AED;--course-materials:#059669;--course-os:#EA580C;
+  --course-ui:#DB2777;--course-dsa:#0891B2;--course-iot:#D97706
+}
+.course-card[data-course="23MAT313"]{--course-accent:var(--course-math)}
+.course-card[data-course="23AID111"]{--course-accent:var(--course-oop)}
+.course-card[data-course="23PHY114"]{--course-accent:var(--course-mechanics)}
+.course-card[data-course="23AID201"]{--course-accent:var(--course-modelling)}
+.course-card[data-course="23CHY115"]{--course-accent:var(--course-materials)}
+.course-card[data-course="23AID213"]{--course-accent:var(--course-os)}
+.course-card[data-course="23AID215"]{--course-accent:var(--course-ui)}
+.course-card[data-course="23AID204"]{--course-accent:var(--course-dsa)}
+.course-card[data-course="23AID212"]{--course-accent:var(--course-iot)}
+.course-card{border-top:3px solid var(--course-accent,var(--maroon))}
+.course-card .course-code,.course-card .card-link{color:var(--course-accent,var(--maroon))}
+.course-card:hover{border-color:var(--course-accent,var(--line))}
+.course-card-link h2{min-height:46px}
+.course-card-stats{display:flex;gap:10px;margin-top:14px;font-size:11px;color:var(--muted)}
+
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.is-visible{opacity:1;transform:none}
+@keyframes float-soft{from{transform:translateY(0)}50%{transform:translateY(-8px)}to{transform:translateY(0)}}
+.hero-visual{animation:float-soft 7s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.hero-visual,.reveal{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+.amma-section{max-width:1180px;margin:20px auto 90px;padding:0 20px;display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center}
+.amma-visual{min-height:330px;border-radius:20px;background:linear-gradient(145deg,#f1dfe3,#fffaf7);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--dark-maroon)}
+.amma-visual span{font:800 42px "Manrope";letter-spacing:5px}
+.amma-visual strong{max-width:260px;margin-top:16px;font-size:14px;line-height:1.7}
+.amma-copy h2,.about-section h2{font:800 clamp(32px,4vw,48px)/1.12 "Manrope";letter-spacing:-2px;margin:10px 0 18px}
+.amma-copy p,.about-section p{line-height:1.75;color:var(--muted)}
+.amma-copy a{color:var(--maroon)}
+.about-section{max-width:1180px;margin:0 auto 90px;padding:55px 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-section h2{max-width:700px}
+.about-section>p:not(.section-kicker){max-width:760px}
+.student-disclaimer{border-left:3px solid var(--maroon);padding-left:14px}
+@media(max-width:780px){.amma-section{grid-template-columns:1fr}.amma-visual{min-height:240px}.amma-visual span{font-size:34px}}
+
+.course-page{border-top:4px solid var(--course-accent,var(--maroon))}
+.project-card{border-top:3px solid var(--maroon)}
+.project-card img{background:#f4eff0}
+
+.project-requirements{max-width:1180px;margin:24px auto;padding:24px 20px}
+.project-requirements h2{font:800 28px "Manrope"}
+.project-record-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.project-record-grid article{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px}
+.project-record-grid h3{font:700 16px "Manrope"}
+.project-record-grid p{color:var(--muted);line-height:1.7}
+.project-record-grid a{color:var(--maroon)}
+@media(max-width:780px){.project-record-grid{grid-template-columns:1fr}}

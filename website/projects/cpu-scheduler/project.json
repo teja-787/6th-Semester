@@ -1,0 +1,1 @@
+{"title":"Operating Systems Simulator","courseCode":"23AID213","description":"CPU scheduling and paging replacement simulator.","status":"Working demonstration","technologies":["HTML","CSS","JavaScript"],"coverImage":"../assets/images/projects/cpu-scheduler.svg","detailPage":"../cpu-scheduler.html","sourceDirectory":"../cpu-scheduler.html","documentation":"../course.html"}

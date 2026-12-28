@@ -45,6 +45,8 @@ const practice={
 fetch("courses.json").then(r=>r.json()).then(courses=>{
  const code=new URLSearchParams(location.search).get("code");
  const course=courses.find(c=>c.code===code)||courses[0];
+ const accents={"23MAT313":"#6366F1","23AID111":"#2563EB","23PHY114":"#0F766E","23AID201":"#7C3AED","23CHY115":"#059669","23AID213":"#EA580C","23AID215":"#DB2777","23AID204":"#0891B2","23AID212":"#D97706"};
+ document.documentElement.style.setProperty("--course-accent",accents[course.code]||"#A4123F");
  document.title=course.code+" — "+course.name+" — Team 15";
  document.getElementById("courseCode").textContent=course.code+" · Team 15";
  document.getElementById("courseTitle").textContent=course.name;
@@ -66,5 +68,6 @@ fetch("courses.json").then(r=>r.json()).then(courses=>{
   "23AID212":"projects/smart-room.html"
  };
  document.getElementById("related").innerHTML=projectLinks[course.code]?`<a class="fundamental-link" href="${projectLinks[course.code]}">Open course demonstration →</a>`:"<a class=\"fundamental-link\" href=\"projects/index.html\">Open project gallery →</a>";
- document.querySelector(".year").textContent=new Date().getFullYear();
+ const year=document.querySelector(".year");
+ if(year) year.textContent=new Date().getFullYear();
 });
