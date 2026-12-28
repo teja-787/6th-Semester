@@ -65,6 +65,6 @@ fetch("courses.json").then(r=>r.json()).then(courses=>{
   "23AID204":"projects/data-structures.html",
   "23AID212":"projects/smart-room.html"
  };
- document.getElementById("related").innerHTML=projectLinks[course.code]?`<a class="fundamental-link" href="${projectLinks[course.code]}">Open course demonstration →</a>`:"<a class=\"fundamental-link\" href=\"projects/index.html\">Open project gallery →</a>";
+ document.getElementById("related").innerHTML=projectLinks[course.code] `<a class="fundamental-link" href="${projectLinks[course.code]}">Open course demonstration →</a>`:"<a class=\"fundamental-link\" href=\"projects/index.html\">Open project gallery →</a>";
  document.querySelector(".year").textContent=new Date().getFullYear();
 });

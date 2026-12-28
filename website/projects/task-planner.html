@@ -3,9 +3,9 @@ let tasks=JSON.parse(localStorage.getItem("team15Tasks")||"[]"),filter="all";
 const list=document.getElementById("taskList");
 function save(){localStorage.setItem("team15Tasks",JSON.stringify(tasks));render()}
 function render(){
- const visible=tasks.filter(t=>filter==="all"||(filter==="completed"?t.done:!t.done));
- list.innerHTML=visible.length?visible.map(t=>`<div class="task ${t.done?"completed":""}"><input type="checkbox" ${t.done?"checked":""} data-action="toggle" data-id="${t.id}" aria-label="Mark complete"><div><h3>${escapeHtml(t.name)}</h3><small>${t.date} · ${t.priority} priority</small></div><div class="task-actions"><button data-action="delete" data-id="${t.id}" aria-label="Delete">×</button></div></div>`).join(""):"<p>No tasks in this view.</p>";
- const done=tasks.filter(t=>t.done).length,pct=tasks.length?Math.round(done/tasks.length*100):0;
+ const visible=tasks.filter(t=>filter==="all"||(filter==="completed" t.done:!t.done));
+ list.innerHTML=visible.length visible.map(t=>`<div class="task ${t.done "completed":""}"><input type="checkbox" ${t.done "checked":""} data-action="toggle" data-id="${t.id}" aria-label="Mark complete"><div><h3>${escapeHtml(t.name)}</h3><small>${t.date} · ${t.priority} priority</small></div><div class="task-actions"><button data-action="delete" data-id="${t.id}" aria-label="Delete">×</button></div></div>`).join(""):"<p>No tasks in this view.</p>";
+ const done=tasks.filter(t=>t.done).length,pct=tasks.length Math.round(done/tasks.length*100):0;
  document.getElementById("progressBar").style.width=pct+"%";document.getElementById("progressText").textContent=pct+"%";
 }
 function escapeHtml(v){return String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}

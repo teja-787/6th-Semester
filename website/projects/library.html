@@ -1,11 +1,61 @@
-﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Library Management System â€” Team 15</title><link rel="stylesheet" href="../assets/css/styles.css"><script src="../assets/js/site-shell.js" defer></script><style>.detail{max-width:900px;margin:auto;padding:50px 20px}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.detail-card{background:white;border:1px solid var(--line);border-radius:14px;padding:20px}.detail-card p,.detail-card li{color:var(--muted);line-height:1.7}.detail-card h2{font:800 20px "Manrope"}.code{background:#171416;color:#eee;border-radius:12px;padding:18px;overflow:auto;font:12px/1.7 monospace}.tag{color:var(--maroon);font-size:9px;font-weight:800;letter-spacing:1.5px}@media(max-width:680px){.detail-grid{grid-template-columns:1fr}}</style></head><body><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">T15</span><span><strong>TEAM 15</strong><small>PROJECT DETAIL</small></span></a></header><main class="detail"><p class="tag">SAMPLE PROJECT â€” FOR DEMONSTRATION</p><h1 style="font:800 42px 'Manrope';letter-spacing:-2px">Library Management System</h1><p>23AID111 â€” Object Oriented Programming Â· Java</p><div class="detail-grid"><article class="detail-card"><h2>Overview</h2><p>A clean console application for managing a small library collection. It demonstrates object-oriented design while keeping the workflow simple and understandable.</p><h2>Problem statement</h2><p>Libraries need a reliable way to add books, search them, issue copies and track availability.</p></article><article class="detail-card"><h2>Objectives</h2><ul><li>Add and display books</li><li>Search by title</li><li>Issue and return books</li><li>Track availability</li></ul></article><article class="detail-card"><h2>Features & concepts</h2><ul><li>Classes and objects</li><li>Encapsulation</li><li>Constructors and methods</li><li>ArrayList collection handling</li></ul></article><article class="detail-card"><h2>Setup</h2><pre class="code">cd website/courses/23AID111-Object-Oriented-Programming/code
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Library Management System - Team 15</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <script src="../assets/js/site-shell.js" defer></script>
+  <style>
+    .detail{max-width:900px;margin:auto;padding:50px 20px}
+    .detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .detail-card{background:white;border:1px solid var(--line);border-radius:14px;padding:20px}
+    .detail-card p,.detail-card li{color:var(--muted);line-height:1.7}
+    .detail-card h2{font:800 20px "Manrope"}
+    .code{background:#171416;color:#eee;border-radius:12px;padding:18px;overflow:auto;font:12px/1.7 monospace}
+    .tag{color:var(--maroon);font-size:9px;font-weight:800;letter-spacing:1.5px}
+    @media(max-width:680px){.detail-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main class="detail">
+    <p class="tag">WORKING DEMONSTRATION</p>
+    <h1 style="font:800 42px 'Manrope';letter-spacing:-2px">Library Management System</h1>
+    <p>23AID111 - Object Oriented Programming - Java</p>
+    <div class="detail-grid">
+      <article class="detail-card">
+        <h2>Problem statement</h2>
+        <p>A small library needs book records, member records, availability checks, and controlled issue and return operations.</p>
+        <h2>Objectives</h2>
+        <ul><li>Add and display books</li><li>Search books</li><li>Issue and return copies</li><li>Verify availability</li></ul>
+      </article>
+      <article class="detail-card">
+        <h2>Concepts demonstrated</h2>
+        <ul><li>Classes and objects</li><li>Encapsulation</li><li>Inheritance</li><li>Interfaces</li><li>Method overriding and polymorphism</li><li>Collections and exception handling</li></ul>
+        <h2>Technologies</h2>
+        <p>Java SE and ArrayList collections.</p>
+      </article>
+    </div>
+    <section class="detail-card" style="margin-top:14px">
+      <h2>How to run</h2>
+      <pre class="code">cd website/courses/23AID111-Object-Oriented-Programming/code
 javac LibraryManagementSystem.java
-java LibraryManagementSystem</pre></article></div><section class="detail-card" style="margin-top:14px"><h2>Source code</h2><p>The complete console example is available in <a href="../courses/23AID111-Object-Oriented-Programming/code/LibraryManagementSystem.java">LibraryManagementSystem.java</a>. It includes the main menu, Book class and LibraryService methods.</p><h2>Example output</h2><pre class="code">1. Add Book
-2. Display Available Books
-3. Search Book
-4. Issue Book
-5. Return Book
-0. Exit
-Choose an option: 4
-Book issued successfully.
-Available: false</pre></section></main></body></html>
+java LibraryManagementSystem</pre>
+      <h2>Working features</h2>
+      <p>The menu supports member creation, book creation, book listing, title search, issue operations, and return operations. Invalid identifiers and unavailable books are handled with clear messages.</p>
+      <h2>Source code</h2>
+      <p>See <a href="../courses/23AID111-Object-Oriented-Programming/code/LibraryManagementSystem.java">LibraryManagementSystem.java</a> and the course <a href="../courses/23AID111-Object-Oriented-Programming/code/README.md">README</a>.</p>
+      <h2>Limitations and future improvements</h2>
+      <p>This console model stores data only in memory. Persistence, duplicate-ID validation, a graphical interface, and formal reporting could be added later.</p>
+      <p><a href="../course.html?code=23AID111">Open Object Oriented Programming fundamentals</a> | <a href="../projects/index.html">Back to Projects</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>© <span data-current-year></span> Team 15 - 6th Semester Academic & Project Hub.</p>
+      <p>Course summaries are introductory. Refer to official university materials for authoritative requirements.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,13 +1,13 @@
 (function () {
   const projectPage = location.pathname.includes("/projects/");
-  const root = projectPage ? "../" : "";
+  const root = projectPage   "../" : "";
   const page = location.pathname.split("/").pop() || "index.html";
   function currentNav() {
-    return page === "courses.html" || page === "course.html" ? "courses"
-      : page === "resources.html" ? "resources"
-      : projectPage ? "projects"
-      : page === "index.html" && location.hash === "#team" ? "team"
-      : page === "index.html" ? "home" : "";
+    return page === "courses.html" || page === "course.html"   "courses"
+      : page === "resources.html"   "resources"
+      : projectPage   "projects"
+      : page === "index.html" && location.hash === "#team"   "team"
+      : page === "index.html"   "home" : "";
   }
 
   const header = document.querySelector(".site-header");
@@ -44,14 +44,14 @@
     if (storedTheme === "dark") document.documentElement.dataset.theme = "dark";
     function updateThemeButton() {
       const dark = document.documentElement.dataset.theme === "dark";
-      themeButton.textContent = dark ? "☀" : "◐";
-      themeButton.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
+      themeButton.textContent = dark   "☀" : "◐";
+      themeButton.setAttribute("aria-label", dark   "Switch to light theme" : "Switch to dark theme");
     }
     updateThemeButton();
     themeButton.addEventListener("click", () => {
       const dark = document.documentElement.dataset.theme !== "dark";
-      document.documentElement.dataset.theme = dark ? "dark" : "light";
-      localStorage.setItem("team15-theme", dark ? "dark" : "light");
+      document.documentElement.dataset.theme = dark   "dark" : "light";
+      localStorage.setItem("team15-theme", dark   "dark" : "light");
       updateThemeButton();
     });
   }
@@ -64,7 +64,7 @@
     if (page === "course.html") {
       breadcrumb.innerHTML = `<a href="${root}index.html">Home</a><span> / </span><a href="${root}courses.html">Courses</a><span> / </span><strong>Course fundamentals</strong>`;
     } else {
-      const label = page === "index.html" ? "Project gallery" : document.title.split(" — ")[0];
+      const label = page === "index.html"   "Project gallery" : document.title.split(" — ")[0];
       breadcrumb.innerHTML = `<a href="${root}index.html">Home</a><span> / </span><a href="${root}projects/index.html">Projects</a><span> / </span><strong>${label}</strong>`;
     }
     main.insertBefore(breadcrumb, main.firstChild);
