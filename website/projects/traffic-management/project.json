@@ -1,0 +1,11 @@
+{
+  "title": "Adaptive IoT Traffic Management",
+  "courseCode": "23AID212",
+  "description": "A multi-junction traffic simulation with adaptive signal timing, simulated sensors and emergency priority.",
+  "status": "Working demonstration",
+  "technologies": ["HTML", "CSS", "JavaScript", "IoT Simulation"],
+  "coverImage": "../assets/images/projects/traffic-management.svg",
+  "detailPage": "../traffic-management.html",
+  "sourceDirectory": "../traffic-management.html",
+  "documentation": "../course.html"
+}

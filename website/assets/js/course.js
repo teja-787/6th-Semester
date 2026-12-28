@@ -45,12 +45,15 @@ const practice={
 fetch("courses.json").then(r=>r.json()).then(courses=>{
  const code=new URLSearchParams(location.search).get("code");
  const course=courses.find(c=>c.code===code)||courses[0];
+ const accents={"23MAT313":"#6366F1","23AID111":"#2563EB","23PHY114":"#0F766E","23AID201":"#7C3AED","23CHY115":"#059669","23AID213":"#EA580C","23AID215":"#DB2777","23AID204":"#0891B2","23AID212":"#D97706"};
+ document.documentElement.style.setProperty("--course-accent",accents[course.code]||"#A4123F");
  document.title=course.code+" — "+course.name+" — Team 15";
  document.getElementById("courseCode").textContent=course.code+" · Team 15";
  document.getElementById("courseTitle").textContent=course.name;
  document.getElementById("courseOverview").textContent=course.description+" This introductory page explains beginner concepts and study strategies; it is not an official syllabus or substitute for university materials.";
  document.getElementById("officialSource").href=sources[course.code]||"https://www.amrita.edu/";
  document.getElementById("conceptGrid").innerHTML=(fundamentals[course.code]||["Consult the official course syllabus for the current course scope.","Use textbooks and faculty materials for authoritative definitions."]).map((text,i)=>`<article class="concept-card"><h3>${i+1}. Key concept</h3><p>${text}</p></article>`).join("");
+ document.getElementById("learningOutcomes").textContent="Official course-outcome numbers and wording are intentionally not reproduced until they are verified against an approved Amrita curriculum or syllabus document. These introductory notes cover the supplied course fundamentals only.";
  document.getElementById("examples").innerHTML=examples[course.code]||"<p>Review worked examples from official course materials.</p>";
  document.getElementById("practice").innerHTML=(practice[course.code]||["Summarise one core topic in your own words.","Create a small worked example."]).map(q=>`<div>${q}</div>`).join("");
  document.getElementById("resources").innerHTML=`<li><a href="${sources[course.code]||"https://www.amrita.edu/"}" target="_blank" rel="noopener">Official Amrita source</a></li><li><a href="resources.html#${course.code}">Browse available course files</a></li><li>Faculty-prescribed textbooks and lab briefs</li>`;
@@ -63,8 +66,9 @@ fetch("courses.json").then(r=>r.json()).then(courses=>{
   "23AID213":"projects/cpu-scheduler.html",
   "23AID215":"projects/task-planner.html",
   "23AID204":"projects/data-structures.html",
-  "23AID212":"projects/smart-room.html"
+  "23AID212":"projects/traffic-management.html"
  };
- document.getElementById("related").innerHTML=projectLinks[course.code] `<a class="fundamental-link" href="${projectLinks[course.code]}">Open course demonstration →</a>`:"<a class=\"fundamental-link\" href=\"projects/index.html\">Open project gallery →</a>";
- document.querySelector(".year").textContent=new Date().getFullYear();
+ document.getElementById("related").innerHTML=projectLinks[course.code]?`<a class="fundamental-link" href="${projectLinks[course.code]}">Open course demonstration →</a>`:"<a class=\"fundamental-link\" href=\"projects/index.html\">Open project gallery →</a>";
+ const year=document.querySelector(".year");
+ if(year) year.textContent=new Date().getFullYear();
 });

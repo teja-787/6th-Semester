@@ -34,4 +34,12 @@ Before opening a pull request:
 - Do not merge until the deployment workflow passes.
 - Never commit passwords, API keys, private student information, or restricted assessment material.
 
+Before a pull request, generate both discovery indexes:
+
+```bash
+python scripts/build_resources_index.py
+python scripts/build_projects_index.py
+python -m http.server 8000 --directory website
+```
+
 Do not upload passwords, API keys, private student information, copyrighted material without permission, or restricted assessment content.

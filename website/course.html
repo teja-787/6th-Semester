@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Course Notes - Team 15</title>
+  <title>Course Notes - TEAM 15</title>
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="assets/images/branding/team15-favicon.svg" type="image/svg+xml">
   <script src="assets/js/site-shell.js" defer></script>
   <style>
     .course-page{max-width:1180px;margin:auto;padding:55px 20px}
@@ -12,11 +13,11 @@
     .course-top h1{font:800 44px/1.1 "Manrope";letter-spacing:-2px;margin:10px 0}
     .note-label{color:var(--maroon);font-size:10px;font-weight:800;letter-spacing:1.6px}
     .concept-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
-    .concept-card{background:white;border:1px solid var(--line);border-radius:13px;padding:18px}
+    .concept-card{background:var(--white);border:1px solid var(--line);border-radius:13px;padding:18px}
     .concept-card h3{font:700 15px "Manrope";margin:0 0 8px}
     .concept-card p,.long-section p,.long-section li{color:var(--muted);line-height:1.75}
-    .long-section{background:white;border:1px solid var(--line);border-radius:13px;padding:24px;margin-top:14px}
-    .formula{background:#f8f1ef;border-left:3px solid var(--maroon);border-radius:8px;padding:14px;margin:12px 0;font-family:monospace}
+    .long-section{background:var(--white);border:1px solid var(--line);border-radius:13px;padding:24px;margin-top:14px}
+    .formula{background:var(--rose);border-left:3px solid var(--maroon);border-radius:8px;padding:14px;margin:12px 0;font-family:monospace}
     .practice{display:grid;grid-template-columns:1fr 1fr;gap:10px}
     .practice div{border:1px solid var(--line);border-radius:10px;padding:14px}
     .source-row{display:flex;justify-content:space-between;gap:20px;font-size:12px;color:var(--muted);margin-top:18px}
@@ -33,11 +34,12 @@
       <h1 id="courseTitle"></h1>
       <p id="courseOverview" style="color:var(--muted);line-height:1.7"></p>
       <div class="source-row">
-        <a id="officialSource" href="#" target="_blank" rel="noopener">Official syllabus / programme source</a>
-        <span>Last reviewed: 25 December 2026</span>
+        <a id="officialSource" href="#" target="_blank" rel="noopener">Official syllabus or programme source</a>
+        <span>Last reviewed: 28 December 2026</span>
       </div>
     </div>
     <section><h2>Course Fundamentals</h2><div id="conceptGrid" class="concept-grid"></div></section>
+    <section class="long-section"><h2>Learning Outcomes</h2><p id="learningOutcomes">Official learning outcome wording has not been verified against an approved course syllabus. The project and study notes use transparent topic-level explanations rather than inventing course outcomes.</p></section>
     <section class="long-section"><h2>Examples and Code</h2><div id="examples"></div></section>
     <section class="long-section"><h2>Practice Questions</h2><div id="practice" class="practice"></div></section>
     <section class="long-section"><h2>Learning Resources</h2><ul id="resources"></ul></section>
