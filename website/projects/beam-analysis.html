@@ -10,7 +10,7 @@ document.getElementById("calculate").onclick=()=>{
  const exact=P*L*L*L/(3*E*I);
  document.getElementById("displacement").textContent=Math.abs(tip*1000).toFixed(3)+" mm";
  document.getElementById("analytical").textContent=(exact*1000).toFixed(3)+" mm";
- document.getElementById("matrix").textContent=a.map(r=>r.map(v=>ke*v>0?(ke*v).toExponential(2):"0").join("  ")).join("\n");
+ document.getElementById("matrix").textContent=a.map(r=>r.map(v=>ke*v>0 (ke*v).toExponential(2):"0").join("  ")).join("\n");
  document.getElementById("beamLine").style.width=(76-Math.min(35,Math.abs(tip/exact)*20))+"%";
 };
 </script></body></html>

@@ -40,8 +40,7 @@
   <script>
     const safe = value => String(value).replace(/[&<>"']/g, char => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[char]));
     fetch("project-index.json").then(response => response.ok ? response.json() : []).then(projects => {
-      const grid = document.getElementById("projectGrid");
-      grid.innerHTML = projects.map(project => `
+      document.getElementById("projectGrid").innerHTML = projects.map(project => `
         <article class="project-card">
           <img src="${safe(project.coverImage)}" alt="${safe(project.title)} illustration" loading="lazy">
           <div class="project-card-body">

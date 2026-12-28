@@ -5,14 +5,14 @@ const history=[];function addHistory(){
  history.unshift({time:new Date().toLocaleTimeString(),temp,humidity,light});history.length=Math.min(history.length,8);
  document.getElementById("historyRows").innerHTML=history.map(r=>`<div class="history-row"><b>${r.time}</b><span>${r.temp}°C · ${r.humidity}% · ${r.light} lx</span></div>`).join("");
 }
-function toggle(button,status){button.classList.toggle("on");status.textContent=button.classList.contains("on")?"ON":"OFF"}
+function toggle(button,status){button.classList.toggle("on");status.textContent=button.classList.contains("on") "ON":"OFF"}
 document.getElementById("fan").onclick=e=>toggle(e.currentTarget,document.getElementById("fanStatus"));document.getElementById("lightSwitch").onclick=e=>toggle(e.currentTarget,document.getElementById("lightStatus"));
 document.getElementById("applyRule").onclick=()=>{
  const threshold=+document.getElementById("temperatureRule").value,action=document.getElementById("ruleAction").value;
  if(!Number.isFinite(threshold)||threshold<0||threshold>50){document.getElementById("ruleStatus").textContent="Enter a temperature between 0 and 50 °C.";return}
  const fan=document.getElementById("fan"),status=document.getElementById("fanStatus"),temperature=parseFloat(document.getElementById("temp").textContent);
  const shouldRun=temperature>threshold;
- fan.classList.toggle("on",action==="ON"?shouldRun:false);status.textContent=fan.classList.contains("on")?"ON":"OFF";
+ fan.classList.toggle("on",action==="ON" shouldRun:false);status.textContent=fan.classList.contains("on") "ON":"OFF";
  document.getElementById("ruleStatus").textContent=`Applied: when temperature > ${threshold} °C, fan is ${action}.`;
 };
 addHistory();setInterval(addHistory,3000);
