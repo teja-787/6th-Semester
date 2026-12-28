@@ -143,7 +143,6 @@ The original Team 15 monogram and project illustration SVG assets are documented
 The Materials Property Explorer is based on the MD-HIT methodology described by Li et al. in `MD-HIT: Machine learning for material property prediction with dataset redundancy control`, DOI `10.1038/s41524-024-01426-z`.
 
 The current website provides an educational sample dataset and a transparent greedy-selection scaffold. It does not contain measured experimental results, a complete pretrained MatScholar model, XRD/OFM datasets or original paper result numbers. Those unavailable items are labelled instead of being fabricated.
-
 ## GitHub Pages deployment
 
 GitHub Actions deploys the `website/` directory on every push to `main`.
